@@ -18,17 +18,21 @@
 </head>
 <body>
 
-<header class="topo{% if page.inicio %} topo-inicio{% endif %}" id="topo">
-  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ logo | relative_url }}" alt="Estúdio Feira"></a>
-  {% if page.inicio and site.data.inicio.apresentacao != '' %}<p class="intro">{{ site.data.inicio.apresentacao }}</p>{% endif %}
-  <nav aria-label="Principal">
-    <ul>
-      <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.collection == 'projetos' %} aria-current="page"{% endif %}>Início</a></li>
-      <li><a href="{{ '/premios/' | relative_url }}"{% if page.url == '/premios/' %} aria-current="page"{% endif %}>Prêmios</a></li>
-      <li><a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a></li>
-      <li><a href="{{ '/contato/' | relative_url }}"{% if page.url == '/contato/' %} aria-current="page"{% endif %}>Contato</a></li>
-    </ul>
-  </nav>
+<header class="topo" id="topo">
+  <div class="topo-in">
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ logo | relative_url }}" alt="Estúdio Feira"></a>
+    <div class="lado">
+    {% if site.data.inicio.apresentacao and site.data.inicio.apresentacao != '' %}<p class="intro">{{ site.data.inicio.apresentacao }}</p>{% endif %}
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.collection == 'projetos' %} aria-current="page"{% endif %}>Início</a></li>
+        <li><a href="{{ '/premios/' | relative_url }}"{% if page.url == '/premios/' %} aria-current="page"{% endif %}>Prêmios</a></li>
+        <li><a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a></li>
+        <li><a href="{{ '/contato/' | relative_url }}"{% if page.url == '/contato/' %} aria-current="page"{% endif %}>Contato</a></li>
+      </ul>
+    </nav>
+    </div>
+  </div>
 </header>
 
 {{ content }}

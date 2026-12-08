@@ -14,21 +14,30 @@ img{display:block;max-width:100%;height:auto}
 .body a{border-bottom:1px solid currentColor}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
-/* ---------- Topo ---------- */
-.topo{background:var(--cor-fundo-topo);padding:32px 0 26px;text-align:center}
-.topo-inicio{padding:40px 0 34px}
-.logo{display:inline-block}
-.logo img{width:calc(var(--logo-largura)*.8);margin:0 auto}
-.topo-inicio .logo img{width:var(--logo-largura)}
-.intro{margin:20px auto 0;max-width:34em;padding-inline:20px;font-size:var(--tamanho-apresentacao);font-weight:300;text-wrap:balance;text-transform:var(--caixa-texto-corrido)}
-.topo nav ul{list-style:none;margin:22px 0 0;padding:0 16px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 44px}
-.topo nav a{display:inline-block;padding:8px 0;font-size:var(--tamanho-menu);font-weight:600;color:var(--menu-cor)}
+/* ---------- Topo: logo à esquerda; frase e menu lado a lado, alinhados ao pé do logo ---------- */
+.topo{background:var(--cor-fundo-topo)}
+.topo-in{max-width:var(--largura-maxima);margin:0 auto;padding:18px max(5vw,20px);display:flex;align-items:flex-end;gap:0 28px}
+.logo{display:block;flex:none}
+.logo img{width:var(--logo-largura)}
+.lado{flex:1 1 auto;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 56px;margin-bottom:-3px}
+.intro{margin:0;font-size:var(--tamanho-apresentacao);font-weight:300;line-height:1.2;text-transform:var(--caixa-texto-corrido)}
+.topo nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 28px}
+.topo nav a{display:inline-block;padding:6px 0 0;font-size:var(--tamanho-menu);font-weight:600;line-height:1.2;color:var(--menu-cor)}
 .topo nav a:hover,.topo nav a:focus-visible{color:var(--menu-cor-ativo)}
 .topo nav a[aria-current]{font-weight:400;color:var(--menu-cor-ativo)}
-@media(max-width:600px){.topo-inicio .logo img{width:calc(var(--logo-largura)*.8)}.intro{font-size:16px}.topo nav ul{gap:0 26px}}
+@media(max-width:760px){
+  .lado{flex-direction:column;align-items:flex-start;gap:2px}
+}
+@media(max-width:600px){
+  .topo-in{padding-block:14px;gap:0 16px}
+  .logo img{width:min(var(--logo-largura),96px)}
+  .intro{font-size:13px}
+  .topo nav ul{gap:0 12px}
+  .topo nav a{font-size:12px}
+}
 
 /* ---------- Página inicial: destaque ---------- */
-.feat{padding-top:56px}
+.feat{padding-top:48px}
 .feat a{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
 .feat .pic{overflow:hidden;background:var(--cor-fundo-topo)}
 .feat img{width:100%;transition:transform .6s ease}
