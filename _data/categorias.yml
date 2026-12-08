@@ -1,0 +1,12 @@
+# Ordem dos botões de filtro na página inicial.
+# Ao criar uma categoria nova, acrescente também em pages.yml (lista "categorias" dos projetos).
+lista:
+  - SESC
+  - Livros
+  - Relatórios
+  - Revista
+  - Comunicação Visual
+  - Apresentações/Cartilhas
+  - Jornal
+  - Didáticos
+  - Papelaria

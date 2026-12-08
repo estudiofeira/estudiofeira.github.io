@@ -1,0 +1,7 @@
+titulo: Prêmios
+introducao: ""
+lista:
+  - ano: "2025"
+    premio: "Nome do prêmio | categoria"
+    projeto: "Nome do projeto"
+    link: ""

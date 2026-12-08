@@ -1,0 +1,16 @@
+---
+layout: base
+title: Contato
+permalink: /contato/
+---
+{% assign c = site.data.contato %}
+<main class="wrap pagina">
+  <h1>{{ c.titulo | default: 'Contato' }}</h1>
+  {% if c.texto and c.texto != '' %}<p class="body">{{ c.texto }}</p>{% endif %}
+  <dl class="contato">
+    {% if c.email and c.email != '' %}<div><dt>E-mail</dt><dd><a href="mailto:{{ c.email }}">{{ c.email }}</a></dd></div>{% endif %}
+    {% if c.telefone and c.telefone != '' %}<div><dt>Telefone</dt><dd><a href="tel:{{ c.telefone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ c.telefone }}</a></dd></div>{% endif %}
+    {% if c.cidade and c.cidade != '' %}<div><dt>Cidade</dt><dd>{{ c.cidade }}</dd></div>{% endif %}
+    {% for l in c.links %}{% if l.url and l.url != '' %}<div><dt>{{ l.nome }}</dt><dd><a href="{{ l.url }}">{{ l.url | remove: 'https://' | remove: 'http://' | remove: 'www.' }}</a></dd></div>{% endif %}{% endfor %}
+  </dl>
+</main>

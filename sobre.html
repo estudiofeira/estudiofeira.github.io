@@ -1,0 +1,13 @@
+---
+layout: base
+title: Sobre
+permalink: /sobre/
+---
+{% assign s = site.data.sobre %}
+<main class="wrap pagina">
+  <h1>{{ s.titulo | default: 'Sobre' }}</h1>
+  <div class="pagina-corpo{% if s.foto and s.foto != '' %} com-foto{% endif %}">
+    {% if s.foto and s.foto != '' %}<img class="foto" src="{{ s.foto | relative_url }}" alt="">{% endif %}
+    <div class="body">{{ s.texto | markdownify }}</div>
+  </div>
+</main>

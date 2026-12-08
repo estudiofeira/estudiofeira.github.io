@@ -1,0 +1,248 @@
+# CONFIGURAÇÃO DO PAINEL (Pages CMS)
+# Depois de subir os arquivos no GitHub, renomeie este arquivo para:  .pages.yml
+# (com ponto no começo). Veja o passo a passo no LEIA-ME.md.
+
+media:
+  input: imagens
+  output: /imagens
+
+content:
+  - name: projetos
+    label: Projetos
+    type: collection
+    path: _projetos
+    filename: "{titulo}.md"
+    view:
+      primary: titulo
+      fields: [titulo, categorias, ordem, publicado]
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: cliente
+        label: Cliente
+        type: string
+      - name: ano
+        label: Ano
+        type: string
+      - name: resumo
+        label: Resumo (uma linha, aparece quando o projeto está em destaque)
+        type: string
+      - name: categorias
+        label: Categorias
+        description: Para criar uma categoria nova, acrescente aqui e em "Categorias (filtros)".
+        type: select
+        options:
+          multiple: true
+          values:
+            - SESC
+            - Livros
+            - Relatórios
+            - Revista
+            - Comunicação Visual
+            - Apresentações/Cartilhas
+            - Jornal
+            - Didáticos
+            - Papelaria
+      - name: ordem
+        label: Ordem na página inicial
+        description: Números menores aparecem primeiro.
+        type: number
+      - name: publicado
+        label: Publicado
+        description: Desmarque para esconder o projeto sem apagar.
+        type: boolean
+        default: true
+      - name: destaque
+        label: Em destaque na página inicial
+        description: Se mais de um estiver marcado, vale o de menor ordem.
+        type: boolean
+        default: false
+      - name: antes_do_estudio
+        label: Antes do estúdio
+        description: Marque para trabalhos feitos antes do Estúdio Feira (ex. Folha).
+        type: boolean
+        default: false
+      - name: premios
+        label: Prêmios
+        description: Um por linha. Deixe vazio se não foi premiado.
+        type: string
+        list: true
+      - name: capa
+        label: Imagem de capa (aparece na grade e no topo do projeto)
+        type: image
+      - name: imagens
+        label: Outras imagens
+        type: image
+        list: true
+      - name: imagens_por_linha
+        label: Imagens por linha
+        type: select
+        default: "1"
+        options:
+          values: ["1", "2"]
+      - name: sobre
+        label: Sobre
+        type: rich-text
+      - name: desenvolvimento
+        label: Desenvolvimento
+        type: rich-text
+      - name: ficha
+        label: Ficha técnica
+        type: object
+        list: true
+        fields:
+          - name: grupo
+            label: Grupo (ex. Catálogo, Comunicação visual)
+            type: string
+          - name: itens
+            label: Créditos
+            type: object
+            list: true
+            fields:
+              - name: funcao
+                label: Função
+                type: string
+              - name: nomes
+                label: Nomes
+                type: string
+
+  - name: inicio
+    label: Página inicial
+    type: file
+    path: _data/inicio.yml
+    fields:
+      - name: apresentacao
+        label: Frase de apresentação
+        type: text
+      - name: titulo_trabalhos
+        label: Título da seção de trabalhos
+        type: string
+
+  - name: sobre
+    label: Sobre
+    type: file
+    path: _data/sobre.yml
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: foto
+        label: Foto (opcional)
+        type: image
+      - name: texto
+        label: Texto
+        type: rich-text
+
+  - name: premios
+    label: Prêmios
+    type: file
+    path: _data/premios.yml
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: introducao
+        label: Texto de introdução (opcional)
+        type: rich-text
+      - name: lista
+        label: Prêmios
+        type: object
+        list: true
+        fields:
+          - name: ano
+            label: Ano
+            type: string
+          - name: premio
+            label: Prêmio
+            type: string
+          - name: projeto
+            label: Projeto
+            type: string
+          - name: link
+            label: Link (opcional)
+            type: string
+
+  - name: contato
+    label: Contato
+    type: file
+    path: _data/contato.yml
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Texto
+        type: string
+      - name: email
+        label: E-mail
+        type: string
+      - name: telefone
+        label: Telefone
+        type: string
+      - name: cidade
+        label: Cidade
+        type: string
+      - name: links
+        label: Redes e links
+        type: object
+        list: true
+        fields:
+          - name: nome
+            label: Nome (ex. Instagram)
+            type: string
+          - name: url
+            label: Endereço completo (https://...)
+            type: string
+
+  - name: categorias
+    label: Categorias (filtros)
+    type: file
+    path: _data/categorias.yml
+    fields:
+      - name: lista
+        label: Categorias, na ordem dos botões
+        type: string
+        list: true
+
+  - name: ajustes
+    label: Ajustes do visual
+    type: file
+    path: _data/ajustes.yml
+    fields:
+      - { name: logo, label: Logo, type: image }
+      - { name: logo_largura, label: Largura do logo (px), type: number }
+      - { name: fonte, label: Fonte (nome no Google Fonts), type: string }
+      - { name: caixa_alta, label: Títulos e menus em caixa alta, type: boolean }
+      - { name: texto_corrido_caixa_alta, label: Texto corrido em caixa alta, type: boolean }
+      - { name: cor_fundo, label: Cor do fundo, type: string }
+      - { name: cor_fundo_topo, label: Cor da faixa do topo, type: string }
+      - { name: cor_texto, label: Cor do texto, type: string }
+      - { name: cor_texto_suave, label: Cor do texto suave, type: string }
+      - { name: cor_destaque, label: Cor de destaque, type: string }
+      - { name: cor_linha_rodape, label: Cor da linha do rodapé, type: string }
+      - { name: cor_linha_secoes, label: Cor das linhas das seções, type: string }
+      - { name: cor_premio_fundo, label: Etiqueta de prêmio (fundo), type: string }
+      - { name: cor_premio_texto, label: Etiqueta de prêmio (texto), type: string }
+      - { name: cor_antes, label: Cor do "Antes do estúdio", type: string }
+      - { name: menu_cor, label: Menu (cor), type: string }
+      - { name: menu_cor_ativo, label: Menu (página atual), type: string }
+      - { name: botao_fundo, label: Botão (fundo), type: string }
+      - { name: botao_texto, label: Botão (texto), type: string }
+      - { name: botao_borda, label: Botão (borda), type: string }
+      - { name: botao_borda_mouse, label: Botão (borda ao passar o mouse), type: string }
+      - { name: botao_ativo_fundo, label: Botão marcado (fundo), type: string }
+      - { name: botao_ativo_texto, label: Botão marcado (texto), type: string }
+      - { name: botao_arredondamento, label: Arredondamento dos botões (999 = pílula, 0 = quadrado), type: number }
+      - { name: tamanho_menu, label: Tamanho do menu (px), type: number }
+      - { name: tamanho_apresentacao, label: Tamanho da frase de apresentação (px), type: number }
+      - { name: tamanho_titulo_destaque, label: Tamanho do título em destaque (px), type: number }
+      - { name: tamanho_titulo_pagina, label: Tamanho do título das páginas (px), type: number }
+      - { name: tamanho_titulo_secao, label: Tamanho dos títulos de seção (px), type: number }
+      - { name: tamanho_titulo_projeto, label: Tamanho do nome do projeto na grade (px), type: number }
+      - { name: tamanho_categoria_projeto, label: Tamanho da categoria na grade (px), type: number }
+      - { name: tamanho_texto, label: Tamanho do texto (px), type: number }
+      - { name: grade_colunas, label: Colunas da grade, type: number }
+      - { name: grade_espaco, label: Espaço entre colunas (px), type: number }
+      - { name: largura_maxima, label: Largura máxima do conteúdo (px), type: number }

@@ -1,0 +1,19 @@
+---
+layout: base
+title: Prêmios
+permalink: /premios/
+---
+{% assign pr = site.data.premios %}
+<main class="wrap pagina">
+  <h1>{{ pr.titulo | default: 'Prêmios' }}</h1>
+  {% if pr.introducao and pr.introducao != '' %}<div class="body intro-pagina">{{ pr.introducao | markdownify }}</div>{% endif %}
+  <ul class="lista-premios">
+    {% for p in pr.lista %}
+    <li>
+      <span class="ano">{{ p.ano }}</span>
+      <span class="premio-nome">{% if p.link and p.link != '' %}<a href="{{ p.link }}">{{ p.premio }}</a>{% else %}{{ p.premio }}{% endif %}</span>
+      <span class="premio-projeto">{{ p.projeto }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</main>

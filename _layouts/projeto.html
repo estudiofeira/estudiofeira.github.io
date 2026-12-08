@@ -1,0 +1,64 @@
+---
+layout: base
+---
+{% assign lista = site.projetos | where_exp: "p", "p.publicado != false" | sort: "ordem", "last" %}
+{% assign i = -1 %}
+{% for p in lista %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign i_ant = i | minus: 1 %}{% assign i_prox = i | plus: 1 %}
+{% assign anterior = nil %}{% assign proximo = nil %}
+{% if i >= 0 and i_ant >= 0 %}{% assign anterior = lista[i_ant] %}{% endif %}
+{% if i >= 0 %}{% assign proximo = lista[i_prox] %}{% endif %}
+
+<main class="wrap projeto">
+  <a class="back" href="{{ '/' | relative_url }}#t-works"><span aria-hidden="true">←</span> Todos os trabalhos</a>
+
+  <div class="head">
+    <h1>{{ page.titulo }}</h1>
+    {% capture meta %}{% if page.cliente and page.cliente != '' %}<span>{{ page.cliente }}</span>{% endif %}{% if page.ano and page.ano != '' %}{% if page.cliente and page.cliente != '' %}<span class="sep">|</span>{% endif %}<span>{{ page.ano }}</span>{% endif %}{% if page.antes_do_estudio %}{% if page.cliente != '' or page.ano != '' %}<span class="sep">|</span>{% endif %}<span class="antes">Antes do estúdio</span>{% endif %}{% endcapture %}
+    {% assign meta_limpo = meta | strip %}
+    {% if meta_limpo != '' %}<p class="meta">{{ meta_limpo }}</p>{% endif %}
+    {% if page.premios.size > 0 or page.categorias.size > 0 %}
+    <ul class="cats" aria-label="Categorias">
+      {% for pr in page.premios %}<li><span class="premio">Premiado | {{ pr }}</span></li>{% endfor %}
+      {% for c in page.categorias %}<li><a href="{{ '/' | relative_url }}#{{ c | slugify }}">{{ c }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+
+  {% if page.capa and page.capa != '' %}
+  <img class="cover" src="{{ page.capa | relative_url }}" alt="{{ page.titulo | escape }}">
+  {% endif %}
+
+  {% assign tem_sobre = page.sobre | strip %}{% assign tem_dev = page.desenvolvimento | strip %}
+  {% if tem_sobre != '' or tem_dev != '' or page.ficha.size > 0 %}
+  <section class="info" aria-label="Informações do projeto">
+    {% if tem_sobre != '' %}
+    <div class="block"><h2>Sobre</h2><div class="body">{{ page.sobre | markdownify }}</div></div>
+    {% endif %}
+    {% if tem_dev != '' %}
+    <div class="block"><h2>Desenvolvimento</h2><div class="body">{{ page.desenvolvimento | markdownify }}</div></div>
+    {% endif %}
+    {% if page.ficha.size > 0 %}
+    <div class="block"><h2>Ficha técnica</h2>
+      <div class="body credits">
+        {% for g in page.ficha %}
+          {% if g.grupo and g.grupo != '' %}<h3>{{ g.grupo }}</h3>{% endif %}
+          <ul>{% for it in g.itens %}<li>{% if it.funcao and it.funcao != '' %}<b>{{ it.funcao }}:</b> {% endif %}{{ it.nomes }}</li>{% endfor %}</ul>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% if page.imagens.size > 0 %}
+  <div class="gal{% if page.imagens_por_linha == '2' %} gal-2{% endif %}">
+    {% for img in page.imagens %}<img src="{{ img | relative_url }}" alt="{{ page.titulo | escape }}, imagem {{ forloop.index | plus: 1 }}" loading="lazy">{% endfor %}
+  </div>
+  {% endif %}
+
+  <nav class="next" aria-label="Outros projetos">
+    {% if anterior %}<a href="{{ anterior.url | relative_url }}"><span aria-hidden="true">←</span><span><small>Anterior</small>{{ anterior.titulo }}</span></a>{% else %}<span></span>{% endif %}
+    {% if proximo %}<a class="prox" href="{{ proximo.url | relative_url }}"><span><small>Próximo</small>{{ proximo.titulo }}</span><span aria-hidden="true">→</span></a>{% endif %}
+  </nav>
+</main>

@@ -1,0 +1,40 @@
+---
+---
+{% assign a = site.data.ajustes %}
+/* Gerado a partir de _data/ajustes.yml: edite as cores e tamanhos pelo painel ou naquele arquivo. */
+:root{
+  --fonte: "{{ a.fonte | default: 'Figtree' }}", "Helvetica Neue", Arial, sans-serif;
+  --caixa: {% if a.caixa_alta %}uppercase{% else %}none{% endif %};
+  --caixa-texto-corrido: {% if a.texto_corrido_caixa_alta %}uppercase{% else %}none{% endif %};
+  --cor-fundo: {{ a.cor_fundo }};
+  --cor-fundo-topo: {{ a.cor_fundo_topo }};
+  --cor-texto: {{ a.cor_texto }};
+  --cor-texto-suave: {{ a.cor_texto_suave }};
+  --cor-destaque: {{ a.cor_destaque }};
+  --cor-linha-rodape: {{ a.cor_linha_rodape }};
+  --cor-linha-secoes: {{ a.cor_linha_secoes }};
+  --cor-premio-fundo: {{ a.cor_premio_fundo }};
+  --cor-premio-texto: {{ a.cor_premio_texto }};
+  --cor-antes: {{ a.cor_antes }};
+  --menu-cor: {{ a.menu_cor }};
+  --menu-cor-ativo: {{ a.menu_cor_ativo }};
+  --botao-fundo: {{ a.botao_fundo }};
+  --botao-texto: {{ a.botao_texto }};
+  --botao-borda: {{ a.botao_borda }};
+  --botao-borda-mouse: {{ a.botao_borda_mouse }};
+  --botao-ativo-fundo: {{ a.botao_ativo_fundo }};
+  --botao-ativo-texto: {{ a.botao_ativo_texto }};
+  --botao-arredondamento: {{ a.botao_arredondamento }}px;
+  --tamanho-menu: {{ a.tamanho_menu }}px;
+  --tamanho-apresentacao: {{ a.tamanho_apresentacao }}px;
+  --tamanho-titulo-destaque: {{ a.tamanho_titulo_destaque }}px;
+  --tamanho-titulo-pagina: {{ a.tamanho_titulo_pagina }}px;
+  --tamanho-titulo-secao: {{ a.tamanho_titulo_secao }}px;
+  --tamanho-titulo-projeto: {{ a.tamanho_titulo_projeto }}px;
+  --tamanho-categoria-projeto: {{ a.tamanho_categoria_projeto }}px;
+  --tamanho-texto: {{ a.tamanho_texto }}px;
+  --logo-largura: {{ a.logo_largura }}px;
+  --grade-colunas: {{ a.grade_colunas }};
+  --grade-espaco: {{ a.grade_espaco }}px;
+  --largura-maxima: {{ a.largura_maxima }}px;
+}

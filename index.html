@@ -1,0 +1,56 @@
+---
+layout: base
+inicio: true
+---
+{% assign projetos = site.projetos | where_exp: "p", "p.publicado != false" | sort: "ordem", "last" %}
+{% assign destaque = projetos | where: "destaque", true | first %}
+
+{% if destaque %}
+<section class="feat wrap" aria-label="Projeto em destaque">
+  <a href="{{ destaque.url | relative_url }}">
+    <div class="pic">{% if destaque.capa and destaque.capa != '' %}<img src="{{ destaque.capa | relative_url }}" alt="{{ destaque.titulo | escape }}">{% endif %}</div>
+    <div>
+      <p class="kicker">Em destaque{% if destaque.categorias.size > 0 %} | {{ destaque.categorias | first }}{% endif %}</p>
+      <h1>{{ destaque.titulo }}</h1>
+      {% if destaque.resumo and destaque.resumo != '' %}<p class="d">{{ destaque.resumo }}</p>{% endif %}
+      <span class="more">Ver projeto</span>
+    </div>
+  </a>
+</section>
+{% endif %}
+
+{% assign tem_premio = false %}{% assign tem_antes = false %}
+{% for p in projetos %}{% if p.premios.size > 0 %}{% assign tem_premio = true %}{% endif %}{% if p.antes_do_estudio %}{% assign tem_antes = true %}{% endif %}{% endfor %}
+
+<section class="works wrap" aria-labelledby="t-works">
+  <h2 id="t-works">{{ site.data.inicio.titulo_trabalhos | default: 'Trabalhos' }}</h2>
+
+  <ul class="filters" id="filters" aria-label="Filtrar por categoria (dá para marcar mais de uma)">
+    <li><button type="button" data-cat="todos" aria-pressed="true">Todos</button></li>
+    {% for c in site.data.categorias.lista %}<li><button type="button" data-cat="{{ c | slugify }}" aria-pressed="false">{{ c }}</button></li>
+    {% endfor %}{% if tem_premio %}<li><button type="button" class="f-premio" data-cat="premiados" aria-pressed="false">Premiados</button></li>{% endif %}
+  </ul>
+
+  {% if tem_antes %}
+  <div class="origem" id="origem" role="group" aria-label="Mostrar">
+    <span>Mostrar:</span>
+    <button type="button" data-o="tudo" aria-pressed="true">Tudo</button>
+    <button type="button" data-o="estudio" aria-pressed="false">Estúdio Feira</button>
+    <button type="button" data-o="antes" aria-pressed="false">Antes do estúdio</button>
+  </div>
+  {% else %}<div class="origem-vazia"></div>{% endif %}
+
+  <div class="grid" id="grid">
+  {% for p in projetos %}
+    <a class="item" href="{{ p.url | relative_url }}" data-cats="{% for c in p.categorias %}{{ c | slugify }} {% endfor %}" data-premio="{% if p.premios.size > 0 %}1{% else %}0{% endif %}" data-antes="{% if p.antes_do_estudio %}1{% else %}0{% endif %}">
+      <div class="pic">
+        {% if p.premios.size > 0 %}<span class="premio">Premiado</span>{% endif %}
+        {% if p.capa and p.capa != '' %}<img src="{{ p.capa | relative_url }}" alt="" loading="lazy">{% else %}<div class="vazio"></div>{% endif %}
+      </div>
+      <p class="t">{{ p.titulo }}</p>
+      <p class="c">{{ p.categorias | join: ' | ' }}{% if p.antes_do_estudio %} <span class="antes">| Antes do estúdio</span>{% endif %}</p>
+    </a>
+  {% endfor %}
+  </div>
+  <p class="nada" id="nada" hidden>Nenhum projeto com essa combinação de filtros.</p>
+</section>

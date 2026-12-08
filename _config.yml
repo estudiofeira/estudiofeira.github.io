@@ -1,0 +1,27 @@
+# Configuração do site (Jekyll, usado pelo GitHub Pages)
+
+title: Estúdio Feira
+lang: pt-BR
+
+# ENDEREÇO DO SITE
+# O repositório se chama estudiofeira.github.io, então o site fica na raiz
+# (https://estudiofeira.github.io) e o baseurl fica vazio, inclusive depois
+# de ligar o domínio estudiofeira.com.br.
+baseurl: ""
+
+collections:
+  projetos:
+    output: true
+    permalink: /projetos/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projetos
+    values:
+      layout: projeto
+
+exclude:
+  - LEIA-ME.md
+  - pages.yml
+  - .pages.yml

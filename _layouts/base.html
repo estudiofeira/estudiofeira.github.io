@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% assign a = site.data.ajustes %}
+{% assign logo = a.logo | default: '/imagens/logo.png' %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.titulo %}{{ page.titulo }} | {% elsif page.title %}{{ page.title }} | {% endif %}Estúdio Feira</title>
+<meta name="description" content="{% if page.resumo and page.resumo != '' %}{{ page.resumo | strip_html | escape }}{% else %}{{ site.data.inicio.apresentacao | strip_html | escape }}{% endif %}">
+<meta property="og:title" content="{% if page.titulo %}{{ page.titulo | escape }} | {% endif %}Estúdio Feira">
+{% if page.capa and page.capa != '' %}<meta property="og:image" content="{{ page.capa | absolute_url }}">{% endif %}
+<link rel="icon" href="{{ logo | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family={{ a.fonte | default: 'Figtree' | replace: ' ', '+' }}:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/ajustes.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+
+<header class="topo{% if page.inicio %} topo-inicio{% endif %}" id="topo">
+  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ logo | relative_url }}" alt="Estúdio Feira"></a>
+  {% if page.inicio and site.data.inicio.apresentacao != '' %}<p class="intro">{{ site.data.inicio.apresentacao }}</p>{% endif %}
+  <nav aria-label="Principal">
+    <ul>
+      <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.collection == 'projetos' %} aria-current="page"{% endif %}>Início</a></li>
+      <li><a href="{{ '/premios/' | relative_url }}"{% if page.url == '/premios/' %} aria-current="page"{% endif %}>Prêmios</a></li>
+      <li><a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a></li>
+      <li><a href="{{ '/contato/' | relative_url }}"{% if page.url == '/contato/' %} aria-current="page"{% endif %}>Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+{{ content }}
+
+<footer class="rodape">
+  <a class="topo-link" href="#topo"><span aria-hidden="true">↑</span> Voltar ao topo</a>
+</footer>
+
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

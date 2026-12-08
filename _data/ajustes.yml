@@ -1,0 +1,47 @@
+# AJUSTES DO SITE
+# Edite pelo painel (Pages CMS) ou aqui mesmo.
+# Cores em código hexadecimal (#rrggbb). Tamanhos em pixels (só o número).
+
+logo: /imagens/logo.png
+logo_largura: 200
+
+# Fonte do Google Fonts (escreva o nome exatamente como aparece lá).
+# A fonte precisa ter os pesos 300, 400, 600 e 700.
+fonte: Figtree
+caixa_alta: true
+texto_corrido_caixa_alta: false
+
+cor_fundo: "#ffffff"
+cor_fundo_topo: "#f3f3f1"
+cor_texto: "#3f3f3f"
+cor_texto_suave: "#8f8f8f"
+cor_destaque: "#a3221d"
+cor_linha_rodape: "#eeeeee"
+cor_linha_secoes: "#3f3f3f"
+cor_premio_fundo: "#a3221d"
+cor_premio_texto: "#ffffff"
+cor_antes: "#b5b5b1"
+
+menu_cor: "#8f8f8f"
+menu_cor_ativo: "#3f3f3f"
+
+botao_fundo: "#ffffff"
+botao_texto: "#3f3f3f"
+botao_borda: "#d6d6d2"
+botao_borda_mouse: "#3f3f3f"
+botao_ativo_fundo: "#3f3f3f"
+botao_ativo_texto: "#ffffff"
+botao_arredondamento: 999
+
+tamanho_menu: 15
+tamanho_apresentacao: 18
+tamanho_titulo_destaque: 40
+tamanho_titulo_pagina: 34
+tamanho_titulo_secao: 22
+tamanho_titulo_projeto: 17
+tamanho_categoria_projeto: 13
+tamanho_texto: 16
+
+grade_colunas: 3
+grade_espaco: 32
+largura_maxima: 1240
