@@ -1,10 +1,10 @@
 titulo: Contato
 texto: "Para orçamentos e conversas sobre projetos:"
-email: "contato@estudiofeira.com.br"
-telefone: ""
-cidade: "São Paulo"
+email: contato@estudiofeira.com.br
+telefone: (11) 99331-2230
+cidade: São Paulo
 links:
   - nome: Instagram
-    url: ""
+    url: https://www.instagram.com/estudio_feira
   - nome: LinkedIn
-    url: ""
+    url: https://www.linkedin.com/in/fernanda-giulietti-66a431b/
