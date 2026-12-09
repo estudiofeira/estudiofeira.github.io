@@ -3,12 +3,12 @@ logo_largura: 140
 fonte: Figtree
 caixa_alta: true
 texto_corrido_caixa_alta: false
-cor_fundo: "#ffffff"
-cor_fundo_topo: "#f3f3f1"
+cor_fundo: "#ebeae6"
+cor_fundo_topo: "#ebeae6"
 cor_texto: "#3f3f3f"
 cor_texto_suave: "#8f8f8f"
 cor_destaque: "#a3221d"
-cor_linha_rodape: "#eeeeee"
+cor_linha_rodape: "#d9d8d3"
 cor_linha_secoes: "#3f3f3f"
 cor_premio_fundo: "#a3221d"
 cor_premio_texto: "#ffffff"
