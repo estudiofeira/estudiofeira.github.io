@@ -63,15 +63,17 @@ img{display:block;max-width:100%;height:auto}
 .origem button{font:inherit;text-transform:inherit;background:none;border:0;border-bottom:1px solid transparent;padding:6px 0;min-height:32px;color:var(--cor-texto-suave);cursor:pointer}
 .origem button:hover{color:var(--cor-texto)}
 .origem button[aria-pressed=true]{color:var(--cor-texto);border-bottom-color:currentColor}
-.grid{columns:var(--grade-colunas) 280px;column-gap:var(--grade-espaco)}
-.item{display:block;break-inside:avoid;margin:0 0 40px}
+.grid{display:grid;grid-template-columns:repeat(var(--grade-colunas),minmax(0,1fr));gap:var(--grade-espaco);align-items:stretch}
+.item{display:flex;flex-direction:column;margin:0;padding:14px 14px 18px;background:var(--cor-cartao,#ffffff)}
 .item[hidden]{display:none}
-.item .pic{position:relative;overflow:hidden;background:var(--cor-fundo-topo)}
-.item img{width:100%;transition:transform .5s ease}
-.item .vazio{aspect-ratio:4/3}
+.item .pic{position:relative;overflow:hidden;background:var(--cor-fundo-topo);aspect-ratio:527/412}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.item .vazio{width:100%;height:100%}
 .item:hover img,.item:focus-visible img{transform:scale(1.03)}
-.item:focus-visible{outline:2px solid var(--cor-texto);outline-offset:6px}
-.item .t{margin:14px 0 0;font-size:var(--tamanho-titulo-projeto);line-height:1.3}
+.item:focus-visible{outline:2px solid var(--cor-texto);outline-offset:4px}
+.item .t{margin:14px 0 0;font-size:var(--tamanho-titulo-projeto);font-weight:600;line-height:1.3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
 .item .c{margin:4px 0 0;font-size:var(--tamanho-categoria-projeto);color:var(--cor-texto-suave)}
 .antes{color:var(--cor-antes)}
 .premio{display:inline-flex;align-items:center;min-height:26px;padding:0 12px;border-radius:999px;background:var(--cor-premio-fundo);color:var(--cor-premio-texto);font-size:12px;font-weight:600}
