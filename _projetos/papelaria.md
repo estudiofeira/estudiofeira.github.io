@@ -1,19 +1,11 @@
 ---
-titulo: "Papelaria"
-cliente: ""
-ano: ""
-resumo: ""
+titulo: Papelaria
 categorias:
-  - "Papelaria"
+  - Papelaria
 ordem: 9
 publicado: true
-destaque: false
+destaque: true
 antes_do_estudio: false
-premios: []
 capa: /imagens/projetos/papelaria.jpg
-imagens: []
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
