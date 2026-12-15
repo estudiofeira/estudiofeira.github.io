@@ -3,7 +3,9 @@
 {% assign a = site.data.ajustes %}
 /* Gerado a partir de _data/ajustes.yml: edite as cores e tamanhos pelo painel ou naquele arquivo. */
 :root{
-  --fonte: "{{ a.fonte | default: 'Figtree' }}", "Helvetica Neue", Arial, sans-serif;
+  --fonte: "{{ a.fonte | default: 'Schibsted Grotesk' }}", "Helvetica Neue", Arial, sans-serif;
+  --fonte-titulos: "{{ a.fonte_titulos | default: 'Libre Caslon Text' }}", Georgia, "Times New Roman", serif;
+  --caixa-titulos: {% if a.caixa_alta_titulos %}uppercase{% else %}none{% endif %};
   --caixa: {% if a.caixa_alta %}uppercase{% else %}none{% endif %};
   --caixa-texto-corrido: {% if a.texto_corrido_caixa_alta %}uppercase{% else %}none{% endif %};
   --cor-fundo: {{ a.cor_fundo }};

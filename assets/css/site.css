@@ -76,7 +76,7 @@ img{display:block;max-width:100%;height:auto}
 @media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
 .item .c{margin:4px 0 0;font-size:var(--tamanho-categoria-projeto);color:var(--cor-texto-suave)}
 .antes{color:var(--cor-antes)}
-.premio{display:inline-flex;align-items:center;min-height:26px;padding:0 12px;border-radius:999px;background:var(--cor-premio-fundo);color:var(--cor-premio-texto);font-size:12px;font-weight:600}
+.premio{display:inline-flex;align-items:center;min-height:26px;padding:0 12px;border-radius:var(--botao-arredondamento);background:var(--cor-premio-fundo);color:var(--cor-premio-texto);font-size:12px;font-weight:600}
 .item .premio{position:absolute;top:12px;left:12px;z-index:1}
 .nada{color:var(--cor-texto-suave)}
 
@@ -133,3 +133,58 @@ img{display:block;max-width:100%;height:auto}
 .rodape{text-align:center;padding:40px 20px 56px;border-top:1px solid var(--cor-linha-rodape);margin-top:40px}
 .topo-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--cor-texto-suave)}
 .topo-link:hover{color:var(--cor-texto)}
+
+/* =========================================================
+   CAMADA EDITORIAL
+   Grotesca (--fonte) em caixa alta para navegação e rótulos;
+   serifada (--fonte-titulos) para títulos e textos.
+   ========================================================= */
+body{letter-spacing:.01em}
+.topo{border-bottom:1px solid var(--cor-linha-secoes)}
+.topo nav a{font-weight:500}
+.topo nav a[aria-current]{font-weight:600}
+
+/* serifada */
+.intro,.feat h1,.feat .d,.item .t,.projeto h1,.projeto .body,.pagina h1,.pagina-corpo .body,.intro-pagina,.premio-nome,.next a span span,.next a>span:not([aria-hidden]){font-family:var(--fonte-titulos);text-transform:var(--caixa-titulos);letter-spacing:0}
+.projeto .credits{font-family:var(--fonte);text-transform:none}
+.intro{font-weight:400;font-size:var(--tamanho-apresentacao)}
+.feat h1,.projeto h1,.pagina h1{font-weight:400;letter-spacing:-.005em;line-height:1.12}
+.feat .d{font-size:18px;color:var(--cor-texto)}
+.item .t{font-weight:400;font-size:var(--tamanho-titulo-projeto);line-height:1.25}
+.next small{font-family:var(--fonte);text-transform:var(--caixa)}
+
+/* rótulos com fio */
+.kicker{color:var(--cor-texto);font-weight:600;font-size:12px;letter-spacing:.08em;border-top:1px solid var(--cor-linha-secoes);padding-top:10px;display:inline-block}
+.works h2{font-weight:600;font-size:13px;letter-spacing:.08em;border-top:1px solid var(--cor-linha-secoes);padding-top:10px;margin-bottom:20px}
+.more{border:0;font-weight:600}.more::after{content:" →"}
+.feat a:hover img{transform:none}
+
+/* filtros e tags retos */
+.filters{gap:6px}
+.filters button{background:transparent;font-size:12.5px;letter-spacing:.04em;min-height:36px;padding:0 14px}
+.premio{font-size:11px;letter-spacing:.06em}
+
+/* cartões */
+.item{padding:0;outline:1px solid var(--botao-borda)}
+.item .pic{background:var(--cor-cartao,#ffffff);border-bottom:1px solid var(--botao-borda)}
+.item:hover img,.item:focus-visible img{transform:none;opacity:.88}
+.item .t{margin:0;padding:14px 14px 0}
+.item .c{padding:4px 14px 16px;font-size:11.5px;letter-spacing:.06em}
+.item:hover .t{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.item .premio{top:10px;left:10px}
+
+/* rodapé */
+.rodape{border-top:1px solid var(--cor-linha-secoes)}
+
+/* filtros: tags retas coladas, formando uma grade */
+.filters{display:flex;flex-wrap:wrap;gap:0;margin:0 0 16px;padding:0 1px 1px 0;list-style:none}
+.filters li{margin:0 -1px -1px 0}
+.filters button,.filters button.f-premio{border:1px solid var(--botao-borda);border-radius:0;background:var(--botao-fundo);color:var(--botao-texto);padding:0 14px;min-height:36px;font-size:12.5px;font-weight:500;letter-spacing:.05em;white-space:nowrap}
+.filters button:hover{background:#f3f3f1;border-color:var(--botao-borda-mouse)}
+.filters button[aria-pressed=true],.filters button.f-premio[aria-pressed=true]{background:var(--botao-ativo-fundo);color:var(--botao-ativo-texto);border-color:var(--botao-ativo-fundo)}
+.filters button:focus-visible{outline:2px solid var(--cor-destaque);outline-offset:-3px}
+.origem{font-size:13px;letter-spacing:.05em;margin-bottom:34px}
+.origem button{font-size:13px;letter-spacing:.05em}
+.origem button[aria-pressed=true]{font-weight:600}
+.premiado{color:var(--cor-premio-fundo)}
+@media(max-width:600px){.filters button{font-size:12px;padding:0 12px}}

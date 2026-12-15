@@ -27,7 +27,7 @@ inicio: true
 
   <ul class="filters" id="filters" aria-label="Filtrar por categoria (dá para marcar mais de uma)">
     <li><button type="button" data-cat="todos" aria-pressed="true">Todos</button></li>
-    {% for c in site.data.categorias.lista %}<li><button type="button" data-cat="{{ c | slugify }}" aria-pressed="false">{{ c }}</button></li>
+    {% for c in site.data.categorias.lista %}<li><button type="button" data-cat="{{ c | slugify }}" aria-pressed="false">{{ c | replace: "/", "/<wbr>" }}</button></li>
     {% endfor %}{% if tem_premio %}<li><button type="button" class="f-premio" data-cat="premiados" aria-pressed="false">Premiados</button></li>{% endif %}
   </ul>
 
@@ -44,11 +44,10 @@ inicio: true
   {% for p in projetos %}
     <a class="item" href="{{ p.url | relative_url }}" data-cats="{% for c in p.categorias %}{{ c | slugify }} {% endfor %}" data-premio="{% if p.premios.size > 0 %}1{% else %}0{% endif %}" data-antes="{% if p.antes_do_estudio %}1{% else %}0{% endif %}">
       <div class="pic">
-        {% if p.premios.size > 0 %}<span class="premio">Premiado</span>{% endif %}
         {% if p.capa and p.capa != '' %}<img src="{{ p.capa | relative_url }}" alt="" loading="lazy">{% else %}<div class="vazio"></div>{% endif %}
       </div>
       <p class="t">{{ p.titulo }}</p>
-      <p class="c">{{ p.categorias | join: ' | ' }}{% if p.antes_do_estudio %} <span class="antes">| Antes do estúdio</span>{% endif %}</p>
+      <p class="c">{{ p.categorias | join: ' | ' }}{% if p.premios.size > 0 %} <span class="premiado">| Premiado</span>{% endif %}{% if p.antes_do_estudio %} <span class="antes">| Antes do estúdio</span>{% endif %}</p>
     </a>
   {% endfor %}
   </div>
