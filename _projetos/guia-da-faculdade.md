@@ -4,7 +4,7 @@ cliente: Estadão
 ano: "2025"
 categorias:
   - Jornal
-ordem: 4
+ordem: 40
 publicado: true
 destaque: false
 antes_do_estudio: false
