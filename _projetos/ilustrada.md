@@ -3,7 +3,7 @@ titulo: Ilustrada
 cliente: Folha de S.Paulo
 categorias:
   - Jornal
-ordem: 12
+ordem: 3
 publicado: true
 destaque: false
 antes_do_estudio: true
