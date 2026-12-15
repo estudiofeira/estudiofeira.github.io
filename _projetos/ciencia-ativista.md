@@ -9,7 +9,7 @@ categorias:
   - Livros
 ordem: 1
 publicado: true
-destaque: true
+destaque: false
 antes_do_estudio: false
 capa: /imagens/projetos/livros.jpg
 imagens_por_linha: "1"
