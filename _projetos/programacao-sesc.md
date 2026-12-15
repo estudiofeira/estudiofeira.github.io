@@ -3,7 +3,7 @@ titulo: Programação Sesc
 cliente: Sesc São Paulo
 categorias:
   - SESC
-ordem: 20
+ordem: 2
 publicado: true
 destaque: true
 antes_do_estudio: false
