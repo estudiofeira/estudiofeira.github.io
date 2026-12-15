@@ -1,19 +1,12 @@
 ---
-titulo: "Ilustrada"
-cliente: "Folha de S.Paulo"
-ano: ""
-resumo: ""
+titulo: Ilustrada
+cliente: Folha de S.Paulo
 categorias:
-  - "Jornal"
-ordem: 6
+  - Jornal
+ordem: 60
 publicado: true
 destaque: false
 antes_do_estudio: true
-premios: []
 capa: /imagens/projetos/jornal.jpg
-imagens: []
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
