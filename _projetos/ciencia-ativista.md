@@ -3,7 +3,7 @@ titulo: Ciência Ativista
 cliente: Editacuja Editora
 ano: "2026"
 resumo: >-
-  Capa e projeto gráfico da Coleção Ciência ativistas, com três livros de Sérgio
+  Capa e projeto gráfico da Coleção Ciência Ativista, com três livros de Sérgio
   Bairon.
 categorias:
   - Livros
