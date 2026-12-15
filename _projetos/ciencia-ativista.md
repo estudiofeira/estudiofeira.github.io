@@ -7,7 +7,7 @@ resumo: >-
   Bairon.
 categorias:
   - Livros
-ordem: 10
+ordem: 1
 publicado: true
 destaque: true
 antes_do_estudio: false
