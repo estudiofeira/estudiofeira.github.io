@@ -145,11 +145,11 @@ body{letter-spacing:.01em}
 .topo nav a[aria-current]{font-weight:600}
 
 /* serifada */
-.intro,.feat h1,.feat .d,.item .t,.projeto h1,.projeto .body,.pagina h1,.pagina-corpo .body,.intro-pagina,.premio-nome,.next a span span,.next a>span:not([aria-hidden]){font-family:var(--fonte-titulos);text-transform:var(--caixa-titulos);letter-spacing:0}
+.intro,.feat h1,.item .t,.projeto h1,.pagina h1,.premio-nome,.next a span span,.next a>span:not([aria-hidden]){font-family:var(--fonte-titulos);text-transform:var(--caixa-titulos);letter-spacing:0}
 .projeto .credits{font-family:var(--fonte);text-transform:none}
 .intro{font-weight:400;font-size:var(--tamanho-apresentacao)}
 .feat h1,.projeto h1,.pagina h1{font-weight:400;letter-spacing:-.005em;line-height:1.12}
-.feat .d{font-size:18px;color:var(--cor-texto)}
+.feat .d{font-size:16px;color:var(--cor-texto)}
 .item .t{font-weight:400;font-size:var(--tamanho-titulo-projeto);line-height:1.25}
 .next small{font-family:var(--fonte);text-transform:var(--caixa)}
 
