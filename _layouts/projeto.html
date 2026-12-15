@@ -1,13 +1,13 @@
 ---
 layout: base
 ---
-{% assign lista = site.projetos | where_exp: "p", "p.publicado != false" | sort: "ordem", "last" %}
+{% include ordem.html %}
 {% assign i = -1 %}
-{% for p in lista %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% for caminho in ordem_caminhos %}{% if caminho == page.relative_path %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
 {% assign i_ant = i | minus: 1 %}{% assign i_prox = i | plus: 1 %}
 {% assign anterior = nil %}{% assign proximo = nil %}
-{% if i >= 0 and i_ant >= 0 %}{% assign anterior = lista[i_ant] %}{% endif %}
-{% if i >= 0 %}{% assign proximo = lista[i_prox] %}{% endif %}
+{% if i >= 0 and i_ant >= 0 %}{% assign c = ordem_caminhos[i_ant] %}{% assign anterior = site.projetos | where: "relative_path", c | first %}{% endif %}
+{% if i >= 0 %}{% assign c = ordem_caminhos[i_prox] %}{% if c %}{% assign proximo = site.projetos | where: "relative_path", c | first %}{% endif %}{% endif %}
 
 <main class="wrap projeto">
   <a class="back" href="{{ '/' | relative_url }}#t-works"><span aria-hidden="true">←</span> Todos os trabalhos</a>

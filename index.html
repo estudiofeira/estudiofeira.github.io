@@ -2,8 +2,8 @@
 layout: base
 inicio: true
 ---
-{% assign projetos = site.projetos | where_exp: "p", "p.publicado != false" | sort: "ordem", "last" %}
-{% assign destaque = projetos | where: "destaque", true | first %}
+{% include ordem.html %}
+{% assign destaque = nil %}{% for caminho in ordem_caminhos %}{% assign p = site.projetos | where: "relative_path", caminho | first %}{% if p.destaque and destaque == nil %}{% assign destaque = p %}{% endif %}{% endfor %}
 
 {% if destaque %}
 <section class="feat wrap" aria-label="Projeto em destaque">
@@ -20,7 +20,7 @@ inicio: true
 {% endif %}
 
 {% assign tem_premio = false %}{% assign tem_antes = false %}
-{% for p in projetos %}{% if p.premios.size > 0 %}{% assign tem_premio = true %}{% endif %}{% if p.antes_do_estudio %}{% assign tem_antes = true %}{% endif %}{% endfor %}
+{% for caminho in ordem_caminhos %}{% assign p = site.projetos | where: "relative_path", caminho | first %}{% if p.premios.size > 0 %}{% assign tem_premio = true %}{% endif %}{% if p.antes_do_estudio %}{% assign tem_antes = true %}{% endif %}{% endfor %}
 
 <section class="works wrap" aria-labelledby="t-works">
   <h2 id="t-works">{{ site.data.inicio.titulo_trabalhos | default: 'Trabalhos' }}</h2>
@@ -41,7 +41,7 @@ inicio: true
   {% else %}<div class="origem-vazia"></div>{% endif %}
 
   <div class="grid" id="grid">
-  {% for p in projetos %}
+  {% for caminho in ordem_caminhos %}{% assign p = site.projetos | where: "relative_path", caminho | first %}
     <a class="item" href="{{ p.url | relative_url }}" data-cats="{% for c in p.categorias %}{{ c | slugify }} {% endfor %}" data-premio="{% if p.premios.size > 0 %}1{% else %}0{% endif %}" data-antes="{% if p.antes_do_estudio %}1{% else %}0{% endif %}">
       <div class="pic">
         {% if p.capa and p.capa != '' %}<img src="{{ p.capa | relative_url }}" alt="" loading="lazy">{% else %}<div class="vazio"></div>{% endif %}
