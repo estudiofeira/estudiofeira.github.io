@@ -1,6 +1,4 @@
 # CONFIGURAÇÃO DO PAINEL (Pages CMS)
-# Depois de subir os arquivos no GitHub, renomeie este arquivo para:  .pages.yml
-# (com ponto no começo). Veja o passo a passo no LEIA-ME.md.
 
 media:
   input: imagens
@@ -46,8 +44,8 @@ content:
             - Didáticos
             - Papelaria
       - name: ordem
-        label: Ordem na página inicial
-        description: Números menores aparecem primeiro.
+        label: Ordem (reserva)
+        description: Só vale para projetos que não estão na página "Ordem dos projetos". Números menores aparecem primeiro.
         type: number
       - name: publicado
         label: Publicado
@@ -107,6 +105,25 @@ content:
               - name: nomes
                 label: Nomes
                 type: string
+
+  - name: ordem
+    label: Ordem dos projetos
+    type: file
+    path: _data/ordem.yml
+    fields:
+      - name: lista
+        label: Projetos, na ordem da página inicial (arraste para reordenar)
+        description: Projetos que não estiverem aqui aparecem depois, pela ordem do campo "Ordem".
+        type: object
+        list: true
+        fields:
+          - name: projeto
+            label: Projeto
+            type: reference
+            options:
+              collection: projetos
+              label: '{fields.titulo}'
+              search: titulo
 
   - name: inicio
     label: Página inicial
@@ -213,8 +230,10 @@ content:
     fields:
       - { name: logo, label: Logo, type: image }
       - { name: logo_largura, label: Largura do logo (px), type: number }
-      - { name: fonte, label: Fonte (nome no Google Fonts), type: string }
-      - { name: caixa_alta, label: Títulos e menus em caixa alta, type: boolean }
+      - { name: fonte, label: Fonte dos menus, tags e textos (nome no Google Fonts), type: string }
+      - { name: fonte_titulos, label: Fonte dos títulos (nome no Google Fonts), type: string }
+      - { name: caixa_alta, label: Menus, tags e rótulos em caixa alta, type: boolean }
+      - { name: caixa_alta_titulos, label: Títulos em caixa alta, type: boolean }
       - { name: texto_corrido_caixa_alta, label: Texto corrido em caixa alta, type: boolean }
       - { name: cor_fundo, label: Cor do fundo, type: string }
       - { name: cor_fundo_topo, label: Cor da faixa do topo, type: string }
