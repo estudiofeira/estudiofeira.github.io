@@ -2,7 +2,7 @@
 titulo: Papelaria
 categorias:
   - Papelaria
-ordem: 9
+ordem: 90
 publicado: true
 destaque: true
 antes_do_estudio: false
