@@ -3,7 +3,7 @@ titulo: Revista sãopaulo
 cliente: Folha de S.Paulo
 categorias:
   - Revista
-ordem: 30
+ordem: 4
 publicado: true
 destaque: false
 antes_do_estudio: true
