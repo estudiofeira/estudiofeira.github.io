@@ -1,19 +1,38 @@
 ---
-titulo: "Ciência Ativista: a teoria encarnada"
-cliente: ""
-ano: ""
-resumo: "Capa e projeto gráfico do livro de Sérgio Bairon."
+titulo: Ciência Ativista
+cliente: Editacuja Editora
+ano: "2026"
+resumo: >-
+  Capa e projeto gráfico da Coleção Ciência ativistas, com três livros de Sérgio
+  Bairon.
 categorias:
-  - "Livros"
-ordem: 1
+  - Livros
+ordem: 10
 publicado: true
 destaque: true
 antes_do_estudio: false
-premios: []
 capa: /imagens/projetos/livros.jpg
-imagens: []
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
+desenvolvimento: |-
+  **edição**
+
+  Érica Casado
+
+  **imagens/frames de vídeos**
+
+  Sérgio Bairon
+
+  **preparação e revisão**
+
+  Fernanda Lutfi
+
+  **projeto gráfico e capa**
+
+  Fernanda Giulietti
+
+  **diagramação**
+
+  Fagner Santos
+ficha:
+  - grupo: Edição
 ---
