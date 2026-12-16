@@ -8,4 +8,4 @@ Como subir:
 3. Commit changes
 
 O que mudou:
-- Sesc | campanhas em banners 2026: a prancha completa embaixo agora é da campanha Experimenta! (no lugar do Sesc 80 anos)
+- Revista Pesquisa FAPESP: projeto novo, entra ESCONDIDO (revise os textos no painel e marque "Publicado")
