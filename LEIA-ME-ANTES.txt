@@ -1,0 +1,20 @@
+PACOTE COMPLETO PARA SUBIR NO GITHUB (Estúdio Feira)
+
+Como subir:
+1. Entre em github.com/estudiofeira/estudiofeira.github.io
+2. Clique em Add file > Upload files
+3. Selecione TUDO o que está dentro desta pasta (menos este arquivo de texto) e arraste para a página
+4. Clique em Commit changes
+5. Espere 1 minuto e recarregue o site com Ctrl + Shift + R
+
+O que este pacote traz:
+- o visual novo do site (fontes, tags, cartões, filtros) e a ordem arrastável
+- os 26 projetos que faltavam (entram escondidos: marque "Publicado" no painel quando preencher)
+- Sesc | anúncio semanal (publicado, com imagens)
+- Sesc | campanhas em banners 2026 (publicado, com imagens)
+- Sesc 80 anos | banners (publicado, com imagens)
+
+O que este pacote NÃO mexe:
+- os textos, cores e ajustes que você editou no painel (pasta _data)
+- os 9 projetos que já estavam no site
+- a configuração do painel (.pages.yml)
