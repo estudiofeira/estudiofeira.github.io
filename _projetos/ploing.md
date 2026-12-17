@@ -1,15 +1,11 @@
 ---
-titulo: "Ploing | tecnologia para crianças"
-cliente: ""
-ano: ""
-resumo: ""
+titulo: Ploing | tecnologia para crianças
 categorias:
-  - "Jornal"
+  - Jornal
 ordem: 300
 publicado: true
 destaque: false
-antes_do_estudio: false
-premios: []
+antes_do_estudio: true
 capa: /imagens/projetos/ploing/01.jpg
 imagens:
   - /imagens/projetos/ploing/02.jpg
@@ -22,7 +18,4 @@ imagens:
   - /imagens/projetos/ploing/09.jpg
   - /imagens/projetos/ploing/10.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
