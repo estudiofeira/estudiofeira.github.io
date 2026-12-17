@@ -1,15 +1,12 @@
 ---
-titulo: "Sinalização Folha 100"
-cliente: "Folha de S.Paulo"
-ano: ""
-resumo: ""
+titulo: Sinalização Folha 100
+cliente: Folha de S.Paulo
 categorias:
-  - "Comunicação Visual"
+  - Comunicação Visual
 ordem: 230
 publicado: true
 destaque: false
-antes_do_estudio: false
-premios: []
+antes_do_estudio: true
 capa: /imagens/projetos/sinalizacao-folha-100/01.jpg
 imagens:
   - /imagens/projetos/sinalizacao-folha-100/02.jpg
@@ -19,7 +16,4 @@ imagens:
   - /imagens/projetos/sinalizacao-folha-100/06.jpg
   - /imagens/projetos/sinalizacao-folha-100/07.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
