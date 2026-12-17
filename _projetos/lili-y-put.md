@@ -1,15 +1,11 @@
 ---
-titulo: "Espetáculo Lili y Put"
-cliente: ""
-ano: ""
-resumo: ""
+titulo: Espetáculo Lili y Put
 categorias:
-  - "Institucional"
+  - Institucional
 ordem: 140
 publicado: true
 destaque: false
-antes_do_estudio: false
-premios: []
+antes_do_estudio: true
 capa: /imagens/projetos/lili-y-put/01.jpg
 imagens:
   - /imagens/projetos/lili-y-put/02.jpg
@@ -57,7 +53,4 @@ imagens:
   - /imagens/projetos/lili-y-put/44.jpg
   - /imagens/projetos/lili-y-put/45.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
