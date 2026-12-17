@@ -1,15 +1,11 @@
 ---
-titulo: "Fronteiras do Pensamento"
-cliente: ""
-ano: ""
-resumo: ""
+titulo: Fronteiras do Pensamento
 categorias:
-  - "Jornal"
+  - Jornal
 ordem: 320
 publicado: true
 destaque: false
-antes_do_estudio: false
-premios: []
+antes_do_estudio: true
 capa: /imagens/projetos/fronteiras-do-pensamento/01.jpg
 imagens:
   - /imagens/projetos/fronteiras-do-pensamento/02.jpg
@@ -20,7 +16,4 @@ imagens:
   - /imagens/projetos/fronteiras-do-pensamento/07.jpg
   - /imagens/projetos/fronteiras-do-pensamento/08.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
