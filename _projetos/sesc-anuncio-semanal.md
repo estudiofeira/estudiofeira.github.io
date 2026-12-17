@@ -4,7 +4,7 @@ cliente: "Sesc São Paulo"
 ano: "2026"
 resumo: "Anúncio semanal da programação do Sesc São Paulo nos jornais de sexta-feira."
 categorias:
-  - "SESC"
+  - "Sesc"
 ordem: 5
 publicado: true
 destaque: false

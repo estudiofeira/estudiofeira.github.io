@@ -3,7 +3,7 @@ titulo: Relatório de responsabilidade socioambiental 2025
 cliente: Grupo Cataratas
 ano: "2025"
 categorias:
-  - Relatórios
+  - "Institucional"
 ordem: 65
 publicado: true
 destaque: false

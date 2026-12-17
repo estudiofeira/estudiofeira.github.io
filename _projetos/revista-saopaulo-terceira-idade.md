@@ -4,14 +4,19 @@ cliente: "Folha de S.Paulo"
 ano: ""
 resumo: ""
 categorias:
-  - "Revista"
+  - "Revistas"
 ordem: 160
-publicado: false
+publicado: true
 destaque: false
 antes_do_estudio: true
 premios: []
-capa: ""
-imagens: []
+capa: /imagens/projetos/revista-saopaulo-terceira-idade/01.jpg
+imagens:
+  - /imagens/projetos/revista-saopaulo-terceira-idade/02.jpg
+  - /imagens/projetos/revista-saopaulo-terceira-idade/03.jpg
+  - /imagens/projetos/revista-saopaulo-terceira-idade/04.jpg
+  - /imagens/projetos/revista-saopaulo-terceira-idade/05.jpg
+  - /imagens/projetos/revista-saopaulo-terceira-idade/06.jpg
 imagens_por_linha: "1"
 sobre: ""
 desenvolvimento: ""

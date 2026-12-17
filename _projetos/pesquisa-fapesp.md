@@ -6,7 +6,7 @@ resumo: >-
   Edição de arte, diagramação e infografia da revista de divulgação científica
   da FAPESP.
 categorias:
-  - Revista
+  - "Revistas"
 ordem: 2
 publicado: true
 destaque: false

@@ -3,7 +3,7 @@ titulo: Pleno | Educação Socioemocional
 cliente: Arco Educação
 ano: "2026"
 categorias:
-  - Relatórios
+  - "Institucional"
 ordem: 70
 publicado: true
 destaque: false

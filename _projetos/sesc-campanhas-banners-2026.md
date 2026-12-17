@@ -4,7 +4,7 @@ cliente: "Sesc São Paulo"
 ano: "2026"
 resumo: "Campanhas do Sesc São Paulo adaptadas para banners animados em 2026."
 categorias:
-  - "SESC"
+  - "Sesc"
 ordem: 7
 publicado: true
 destaque: false

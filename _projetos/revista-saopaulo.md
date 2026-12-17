@@ -2,7 +2,7 @@
 titulo: Revista sãopaulo
 cliente: Folha de S.Paulo
 categorias:
-  - Revista
+  - "Revistas"
 ordem: 4
 publicado: true
 destaque: false

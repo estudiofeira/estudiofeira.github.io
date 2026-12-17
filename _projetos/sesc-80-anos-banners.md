@@ -4,7 +4,7 @@ cliente: "Sesc São Paulo"
 ano: "2026"
 resumo: "Campanha de banners animados dos 80 anos do Sesc, em 13 formatos."
 categorias:
-  - "SESC"
+  - "Sesc"
 ordem: 6
 publicado: true
 destaque: false

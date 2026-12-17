@@ -12,8 +12,28 @@ permalink: /premios/
     <li>
       <span class="ano">{{ p.ano }}</span>
       <span class="premio-nome">{% if p.link and p.link != '' %}<a href="{{ p.link }}">{{ p.premio }}</a>{% else %}{{ p.premio }}{% endif %}</span>
-      <span class="premio-projeto">{{ p.projeto }}</span>
+      {% assign alvo = '' %}{% assign tipo = '' %}{% assign c = p.pagina | default: '' | strip %}{% if c != '' %}{% assign c0 = c | slice: 0 %}{% if c0 == "/" %}{% assign c = c | slice: 1, 500 %}{% endif %}{% assign pj = site.projetos | where: "relative_path", c | first %}{% if pj and pj.publicado != false %}{% assign alvo = pj.url | relative_url %}{% assign tipo = 'projeto' %}{% endif %}{% endif %}{% if tipo == '' and p.imagem and p.imagem != '' %}{% assign alvo = p.imagem | relative_url %}{% assign tipo = 'imagem' %}{% endif %}
+      {% assign nome = p.projeto | default: '' %}{% if nome == '' and tipo != '' %}{% assign nome = 'Ver trabalho' %}{% endif %}
+      <span class="premio-projeto">{% if tipo == 'projeto' %}<a href="{{ alvo }}">{{ nome }}<span aria-hidden="true"> →</span></a>{% elsif tipo == 'imagem' %}<a href="{{ alvo }}" class="abre-imagem" data-legenda="{{ p.premio | escape }}{% if p.projeto and p.projeto != '' %} | {{ p.projeto | escape }}{% endif %}">{{ nome }}<span aria-hidden="true"> +</span></a>{% else %}{{ nome }}{% endif %}</span>
     </li>
     {% endfor %}
   </ul>
 </main>
+<dialog class="zoom" id="zoom" aria-label="Imagem ampliada">
+  <button type="button" class="zoom-fechar" aria-label="Fechar">Fechar ×</button>
+  <img src="" alt="">
+  <p class="zoom-legenda"></p>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('zoom'); if(!d||!d.showModal) return;
+  var img=d.querySelector('img'), leg=d.querySelector('.zoom-legenda');
+  document.querySelectorAll('a.abre-imagem').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault(); img.src=a.getAttribute('href'); img.alt=a.dataset.legenda||''; leg.textContent=a.dataset.legenda||''; d.showModal();
+    });
+  });
+  d.addEventListener('click',function(e){ if(e.target===d||e.target.closest('.zoom-fechar')) d.close(); });
+  d.addEventListener('close',function(){ img.src=''; });
+})();
+</script>
