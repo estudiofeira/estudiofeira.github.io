@@ -1,15 +1,11 @@
 ---
-titulo: "Miscelânea | Suplemento Vitrine e capas"
-cliente: ""
-ano: ""
-resumo: ""
+titulo: Suplemento Vitrine e capas
 categorias:
-  - "Revistas"
+  - Revistas
 ordem: 210
 publicado: true
 destaque: false
-antes_do_estudio: false
-premios: []
+antes_do_estudio: true
 capa: /imagens/projetos/miscelanea/01.jpg
 imagens:
   - /imagens/projetos/miscelanea/02.jpg
@@ -25,7 +21,4 @@ imagens:
   - /imagens/projetos/miscelanea/12.jpg
   - /imagens/projetos/miscelanea/13.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
