@@ -2,7 +2,7 @@
 # Edite pelo painel (Pages CMS) ou aqui mesmo.
 # Cores em código hexadecimal (#rrggbb). Tamanhos em pixels (só o número).
 
-logo: /imagens/logo.png
+logo: /imagens/logo.svg
 logo_largura: 140
 
 # Fontes do Google Fonts (escreva o nome exatamente como aparece lá).
