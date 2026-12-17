@@ -76,3 +76,15 @@
     });
   }
 })();
+
+/* imagens pequenas (do site antigo) não são ampliadas:
+   ficam no tamanho real e, na galeria, duas por linha */
+(function(){
+  function ajusta(img){
+    var w=img.naturalWidth; if(!w) return;
+    if(w<800){ img.classList.add('pequena'); img.style.maxWidth=w+'px'; }
+  }
+  document.querySelectorAll('.gal img, img.cover').forEach(function(img){
+    if(img.complete) ajusta(img); else img.addEventListener('load',function(){ajusta(img);});
+  });
+})();
