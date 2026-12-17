@@ -9,6 +9,10 @@ ordem: 80
 publicado: true
 destaque: false
 antes_do_estudio: false
-capa: /imagens/projetos/didaticos.jpg
+capa: /imagens/projetos/colecao-interacao/01.jpg
+imagens:
+  - /imagens/projetos/colecao-interacao/02.gif
+  - /imagens/projetos/colecao-interacao/03.jpg
+  - /imagens/projetos/colecao-interacao/04.jpg
 imagens_por_linha: "1"
 ---
