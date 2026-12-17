@@ -5,7 +5,7 @@ categorias:
 ordem: 50
 publicado: true
 destaque: false
-antes_do_estudio: false
+antes_do_estudio: true
 capa: /imagens/projetos/100-anos-do-classico/01.jpg
 imagens:
   - /imagens/projetos/100-anos-do-classico/02.jpg
