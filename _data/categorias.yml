@@ -1,7 +1,5 @@
-# Ordem dos botões de filtro na página inicial.
-# Ao criar uma categoria nova, acrescente também em pages.yml (lista "categorias" dos projetos).
 lista:
-  - SESC
+  - Sesc
   - Livros
   - Relatórios
   - Revista
