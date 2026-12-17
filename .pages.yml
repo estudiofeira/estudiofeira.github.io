@@ -34,12 +34,11 @@ content:
         options:
           multiple: true
           values:
-            - SESC
+            - Sesc
             - Livros
-            - Relatórios
-            - Revista
+            - Institucional
+            - Revistas
             - Comunicação Visual
-            - Apresentações/Cartilhas
             - Jornal
             - Didáticos
             - Papelaria
@@ -84,7 +83,7 @@ content:
         label: Sobre
         type: rich-text
       - name: desenvolvimento
-        label: Desenvolvimento
+        label: Processo
         type: rich-text
       - name: ficha
         label: Ficha técnica
@@ -175,10 +174,22 @@ content:
             label: Prêmio
             type: string
           - name: projeto
-            label: Projeto
+            label: Trabalho premiado
             type: string
+          - name: pagina
+            label: Projeto no site (opcional)
+            description: Se o trabalho tem página no site, escolha aqui. O nome do trabalho vira link para o projeto.
+            type: reference
+            options:
+              collection: projetos
+              label: '{fields.titulo}'
+              search: titulo
+          - name: imagem
+            label: Imagem (opcional)
+            description: Para trabalhos sem página no site. A imagem abre ampliada ao clicar no nome do trabalho.
+            type: image
           - name: link
-            label: Link (opcional)
+            label: Link do prêmio (opcional)
             type: string
 
   - name: contato
