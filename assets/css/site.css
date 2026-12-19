@@ -130,7 +130,12 @@ img{display:block;max-width:100%;height:auto}
 @media(max-width:600px){.contato div{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- Rodapé ---------- */
-.rodape{text-align:center;padding:40px 20px 56px;border-top:1px solid var(--cor-linha-rodape);margin-top:40px}
+.rodape{padding:28px 0 40px;border-top:1px solid var(--cor-linha-rodape);margin-top:40px}
+.rodape-in{max-width:var(--largura-maxima);margin:0 auto;padding:0 max(5vw,20px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--cor-texto-suave)}
+.assinatura{margin:0}
+.assinatura a{color:inherit}
+.assinatura a:hover{color:var(--cor-texto)}
+@media (max-width:640px){.rodape-in{flex-direction:column;align-items:flex-start}.assinatura .sep{display:none}.assinatura a{display:block;margin-top:4px}}
 .topo-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--cor-texto-suave)}
 .topo-link:hover{color:var(--cor-texto)}
 

@@ -47,7 +47,10 @@
 {{ content }}
 
 <footer class="rodape">
-  <a class="topo-link" href="#topo"><span aria-hidden="true">↑</span> Voltar ao topo</a>
+  <div class="rodape-in">
+    <p class="assinatura">© {{ site.time | date: '%Y' }} Estúdio Feira<span class="sep"> | </span><a href="mailto:{{ site.data.contato.email }}">{{ site.data.contato.email }}</a><span class="sep"> | </span><a href="https://www.instagram.com/estudio_feira" target="_blank" rel="noopener">@estudio_feira</a></p>
+    <a class="topo-link" href="#topo"><span aria-hidden="true">↑</span> Voltar ao topo</a>
+  </div>
 </footer>
 
 <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
