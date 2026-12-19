@@ -5,8 +5,8 @@ fonte_titulos: Libre Caslon Text
 caixa_alta: true
 caixa_alta_titulos: false
 texto_corrido_caixa_alta: false
-cor_fundo: "#F7F5F0"
-cor_fundo_topo: "#F7F5F0"
+cor_fundo: "#FAF9F6"
+cor_fundo_topo: "#FAF9F6"
 cor_texto: "#111111"
 cor_texto_suave: "#6b6b6b"
 cor_destaque: "#a3221d"
@@ -17,7 +17,7 @@ cor_premio_texto: "#ffffff"
 cor_antes: "#b5b5b1"
 menu_cor: "#6b6b6b"
 menu_cor_ativo: "#111111"
-botao_fundo: "#F7F5F0"
+botao_fundo: "#FAF9F6"
 botao_texto: "#111111"
 botao_borda: "#111111"
 botao_borda_mouse: "#111111"
