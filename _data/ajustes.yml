@@ -1,21 +1,12 @@
-# AJUSTES DO SITE
-# Edite pelo painel (Pages CMS) ou aqui mesmo.
-# Cores em código hexadecimal (#rrggbb). Tamanhos em pixels (só o número).
-
 logo: /imagens/logo.svg
 logo_largura: 140
-
-# Fontes do Google Fonts (escreva o nome exatamente como aparece lá).
-# fonte: a grotesca dos menus, filtros e rótulos (pesos 400 a 700).
-# fonte_titulos: a serifada dos títulos e textos.
 fonte: Schibsted Grotesk
 fonte_titulos: Libre Caslon Text
-caixa_alta_titulos: false
 caixa_alta: true
+caixa_alta_titulos: false
 texto_corrido_caixa_alta: false
-
-cor_fundo: "#ffffff"
-cor_fundo_topo: "#ffffff"
+cor_fundo: "#F7F5F0"
+cor_fundo_topo: "#F7F5F0"
 cor_texto: "#111111"
 cor_texto_suave: "#6b6b6b"
 cor_destaque: "#a3221d"
@@ -24,18 +15,15 @@ cor_linha_secoes: "#111111"
 cor_premio_fundo: "#a3221d"
 cor_premio_texto: "#ffffff"
 cor_antes: "#b5b5b1"
-
 menu_cor: "#6b6b6b"
 menu_cor_ativo: "#111111"
-
-botao_fundo: "#ffffff"
+botao_fundo: "#F7F5F0"
 botao_texto: "#111111"
 botao_borda: "#111111"
 botao_borda_mouse: "#111111"
 botao_ativo_fundo: "#111111"
 botao_ativo_texto: "#ffffff"
 botao_arredondamento: 0
-
 tamanho_menu: 15
 tamanho_apresentacao: 18
 tamanho_titulo_destaque: 40
@@ -44,7 +32,6 @@ tamanho_titulo_secao: 22
 tamanho_titulo_projeto: 19
 tamanho_categoria_projeto: 13
 tamanho_texto: 16
-
 grade_colunas: 3
 grade_espaco: 32
 largura_maxima: 1240
