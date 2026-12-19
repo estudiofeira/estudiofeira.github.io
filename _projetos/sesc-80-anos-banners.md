@@ -6,7 +6,7 @@ resumo: "Campanha de banners animados dos 80 anos do Sesc, em 13 formatos."
 categorias:
   - "Sesc"
 ordem: 6
-publicado: true
+publicado: false
 destaque: false
 antes_do_estudio: false
 premios: []
