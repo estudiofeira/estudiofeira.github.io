@@ -1,15 +1,14 @@
 ---
-titulo: "Impeachment 2016"
-cliente: "Folha de S.Paulo"
-ano: ""
-resumo: ""
+titulo: Impeachment 2016
+cliente: Folha de S.Paulo
 categorias:
-  - "Jornal"
+  - Jornal
 ordem: 330
 publicado: true
 destaque: false
 antes_do_estudio: true
-premios: []
+premios:
+  - SND | 2016
 capa: /imagens/projetos/impeachment-2016/01.jpg
 imagens:
   - /imagens/projetos/impeachment-2016/02.jpg
@@ -20,7 +19,4 @@ imagens:
   - /imagens/projetos/impeachment-2016/07.jpg
   - /imagens/projetos/impeachment-2016/08.jpg
 imagens_por_linha: "1"
-sobre: ""
-desenvolvimento: ""
-ficha: []
 ---
