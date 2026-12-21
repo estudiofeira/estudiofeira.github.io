@@ -13,12 +13,10 @@ destaque: false
 antes_do_estudio: false
 capa: /imagens/projetos/ciencia-ativista/01.jpg
 imagens:
+  - /imagens/projetos/ciencia-ativista/capas-abertas.jpg
   - /imagens/projetos/ciencia-ativista/02.jpg
   - /imagens/projetos/ciencia-ativista/03.jpg
-  - /imagens/projetos/ciencia-ativista/04.jpg
-  - /imagens/projetos/ciencia-ativista/05.jpg
-  - /imagens/projetos/ciencia-ativista/06.jpg
-  - /imagens/projetos/ciencia-ativista/07.jpg
+  - /imagens/projetos/ciencia-ativista/miolo-livro-1.gif
 imagens_por_linha: "1"
 desenvolvimento: |-
   **edição**
@@ -40,6 +38,4 @@ desenvolvimento: |-
   **diagramação**
 
   Fagner Santos
-ficha:
-  - grupo: Edição
 ---
