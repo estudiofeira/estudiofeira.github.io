@@ -4,7 +4,7 @@ cliente: Escola da Inteligência | Arco Educação
 categorias:
   - Revistas
 ordem: 200
-publicado: true
+publicado: false
 destaque: false
 antes_do_estudio: false
 capa: /imagens/projetos/revista-da-familia-2026/01.jpg

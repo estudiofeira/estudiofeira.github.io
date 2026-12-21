@@ -1,25 +1,26 @@
 ---
 titulo: Revista da Família
 cliente: Escola da Inteligência | Arco Educação
-ano: "2026"
+ano: "2026 e 2027"
 categorias:
   - Revistas
 ordem: 170
 publicado: true
 destaque: false
 antes_do_estudio: false
-capa: /imagens/projetos/revista-da-familia-alex-kidd/01.jpg
+capa: /imagens/projetos/revista-da-familia-alex-kidd/capa.jpg
 imagens:
-  - /imagens/projetos/revista-da-familia-alex-kidd/02.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/03.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/04.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/05.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/06.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/07.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/08.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/09.jpg
-  - /imagens/projetos/revista-da-familia-alex-kidd/10.jpg
+  - /imagens/projetos/revista-da-familia-alex-kidd/2027-paginas.mp4
+  - /imagens/projetos/revista-da-familia-alex-kidd/2027-estudos-de-capa.jpg
+  - /imagens/projetos/revista-da-familia-alex-kidd/comparacao-sumario.jpg
+  - /imagens/projetos/revista-da-familia-alex-kidd/comparacao-materia.jpg
+  - /imagens/projetos/revista-da-familia-alex-kidd/comparacao-anota-ai.jpg
+  - /imagens/projetos/revista-da-familia-alex-kidd/2026-paginas.mp4
 imagens_por_linha: "1"
-sobre: Em parceria com Alex Kidd
-desenvolvimento: Atualização do projeto de 2025, também desenvolvido pelo estúdio.
+sobre: Projeto gráfico de 2027 em parceria com Alex Kidd
+desenvolvimento: >-
+  Dois projetos gráficos para a revista anual das famílias dos alunos da Escola
+  da Inteligência. Nas imagens, primeiro o novo projeto para a edição 2027, com
+  os estudos de capa; depois, algumas seções lado a lado com a edição 2026, que
+  aparece inteira no fim.
 ---
