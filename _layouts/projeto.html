@@ -53,7 +53,7 @@ layout: base
 
   {% if page.imagens.size > 0 %}
   <div class="gal{% if page.imagens_por_linha == '2' %} gal-2{% endif %}">
-    {% for img in page.imagens %}<img src="{{ img | relative_url }}" alt="{{ page.titulo | escape }}, imagem {{ forloop.index | plus: 1 }}" loading="lazy">{% endfor %}
+    {% for img in page.imagens %}{% assign ext = img | split: '.' | last | downcase %}{% if ext == 'mp4' or ext == 'webm' %}<video src="{{ img | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ page.titulo | escape }}, vídeo {{ forloop.index | plus: 1 }}"></video>{% else %}<img src="{{ img | relative_url }}" alt="{{ page.titulo | escape }}, imagem {{ forloop.index | plus: 1 }}" loading="lazy">{% endif %}{% endfor %}
   </div>
   {% endif %}
 

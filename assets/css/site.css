@@ -216,6 +216,8 @@ body{letter-spacing:.01em}
 /* galeria: imagens pequenas no tamanho real, duas por linha */
 .gal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start}
 .gal img{width:100%;height:auto}
+.gal video{display:block;width:100%;height:auto;background:#ECECEA}
+.gal-2 video{width:calc(50% - 12px)}
 .gal img.pequena{width:calc(50% - 12px)}
 .gal-2 img{width:calc(50% - 12px)}
 img.cover.pequena{width:auto;margin-left:auto;margin-right:auto;display:block}
