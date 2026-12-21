@@ -18,24 +18,14 @@ imagens:
   - /imagens/projetos/ciencia-ativista/03.jpg
   - /imagens/projetos/ciencia-ativista/miolo-livro-1.gif
 imagens_por_linha: "1"
-desenvolvimento: |-
-  **edição**
-
-  Érica Casado
-
-  **imagens/frames de vídeos**
-
-  Sérgio Bairon
-
-  **preparação e revisão**
-
-  Fernanda Lutfi
-
-  **projeto gráfico e capa**
-
-  Fernanda Giulietti
-
-  **diagramação**
-
-  Fagner Santos
+ficha:
+  - itens:
+      - funcao: Edição
+        nomes: Érica Casado
+      - funcao: Imagens/frames de vídeos
+        nomes: Sérgio Bairon
+      - funcao: Preparação e revisão
+        nomes: Fernanda Lutfi
+      - funcao: Diagramação
+        nomes: Fagner Santos
 ---
